@@ -1,0 +1,1 @@
+Polymorphism means many forms; in this instance, it was used in Form1.cs, line 5 where SmartDevice[] _devices = new SmartDevice[4]; This allows the array to house different types of smart devices, such as SmartLight and SmartThermostat, instead of being limited to a single type where we will have to create an array for SmartLight and SmartThermostat individually.
